@@ -1,4 +1,5 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Émeraude Nail Studio — refined nail care. Explore our studio, services and booking estimates."><title>Émeraude Nail Studio | A moment of elegance</title><link rel="stylesheet" href="style.css"><script defer src="config.js"></script><script defer src="catalog.js"></script><script defer src="ops-engine.js"></script><script defer src="script.js"></script></head><body>
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Émeraude Nail Studio — refined nail care. Explore our studio, services and booking estimates."><title>Émeraude Nail Studio | A moment of elegance</title><link rel="stylesheet" href="style.css"><script src="config.js"></script><meta name="emeraude-ui-version" content="3.2-en">
+</head><body>
 <header class="header"><a class="brand" href="#home">ÉMERAUDE<span>NAIL STUDIO</span></a><button class="menu" aria-label="Open menu" aria-expanded="false">☰</button><nav><a href="#space">The Studio</a><a href="#services">Services</a><a href="#collection">Gallery</a><a href="#products">Products</a></nav><a class="btn small" href="#booking">Book now</a></header>
 <main id="home">
 <section class="hero"><div class="hero-copy"><div class="eyebrow">ÉMERAUDE • NAIL & BEAUTY</div><h1>Beauty begins<br>with the <em>little things.</em></h1><p>A quiet moment just for you. Discover nail artistry and self-care in an elegant emerald setting.</p><div class="actions"><a class="btn gold" href="#booking">Book your experience</a><a class="outline" href="#services">Explore services</a></div><span class="hero-note">Concept website · illustrative images and prices</span></div><div class="hero-image" role="img" aria-label="Emerald green and champagne gold salon interior"></div></section>
@@ -11,4 +12,140 @@
 <section class="faq section"><div><div class="eyebrow">GOOD TO KNOW</div><h2>Good to know.</h2></div><div><details><summary>Is my booking confirmed immediately?</summary><p>No. Demo bookings stay in your browser and do not send personal details. When connected to the database, requests await studio confirmation.</p></details><details><summary>How is nail art priced?</summary><p>Starting and per-nail prices depend on the design, technique and accessories. The studio confirms the price before service.</p></details><details><summary>Can I select multiple services?</summary><p>Yes. Select individual services or a package. Adjust quantities for per-nail services in the booking form.</p></details></div></section>
 </main><footer><div class="brand">ÉMERAUDE<span>NAIL STUDIO</span></div><p>Luxury nail studio · illustrative concept</p><p>Address, opening hours and contact details will be added once confirmed.</p><a href="#home">Back to top</a></footer>
 <dialog id="lightbox"><button class="close" aria-label="Close image">×</button><div id="lightbox-image" class="photo"></div><p id="lightbox-caption"></p></dialog>
+
+<!-- Embedded catalog.js | English 3.2 -->
+<script>
+const catalog=[
+["basic-mani","Manicure","Basic Manicure",100000,30,"Basic nail care","fixed"],
+["classic-mani","Manicure","Classic Manicure",150000,45,"Nail shaping and cuticle care","fixed"],
+["spa-mani","Manicure","Spa Manicure",250000,60,"Care and relaxation","fixed"],
+["luxury-mani","Manicure","Luxury Manicure",350000,75,"Premium care ritual","fixed"],
+["regular-polish","Manicure","Regular Polish",80000,25,"Regular polish color","fixed"],
+["gel","Manicure","Gel Polish",180000,40,"Gel color","fixed"],
+["basic-pedi","Pedicure","Basic Pedicure",150000,35,"Basic toenail care","fixed"],
+["classic-pedi","Pedicure","Classic Pedicure",220000,45,"Toenail and foot care","fixed"],
+["spa-pedi","Pedicure","Spa Pedicure",350000,60,"Care and relaxation","fixed"],
+["luxury-pedi","Pedicure","Luxury Pedicure",500000,80,"Premium care ritual","fixed"],
+["heel","Pedicure","Heel Exfoliation",100000,20,"Add-on service","fixed"],
+["massage","Pedicure","Foot Massage",150000,30,"Add-on service","fixed"],
+["french","Nail Art","French Nail",100000,20,"Starting price / set","from"],
+["ombre","Nail Art","Ombre Nail",150000,25,"Starting price / set","from"],
+["cateye","Nail Art","Cat Eye",120000,20,"Starting price / set","from"],
+["chrome","Nail Art","Chrome Nail",150000,25,"Starting price / set","from"],
+["art","Nail Art","Hand-Painted Nail Art",20000,5,"Starting price / nail","per_nail"],
+["charm","Nail Art","Gems and Charms",15000,5,"Starting price / nail","per_nail"],
+["custom","Nail Art","Custom Nail Design",300000,60,"Starting price / set","from"],
+["gelx","Extensions & Removal","Gel-X Extensions",350000,90,"Starting price / set","from"],
+["acrylic","Extensions & Removal","Acrylic Extensions",400000,100,"Starting price / set","from"],
+["builder","Extensions & Removal","Builder Gel",300000,70,"Starting price / set","from"],
+["tips","Extensions & Removal","Full-Cover Tips",250000,60,"Starting price / set","from"],
+["fill","Extensions & Removal","Nail Fill",200000,45,"Starting price / set","from"],
+["remove-gel","Extensions & Removal","Gel Removal",70000,20,"Starting price / set","from"],
+["remove-extension","Extensions & Removal","Extension Removal",120000,35,"Starting price / set","from"],
+["repair","Extensions & Removal","Nail Repair",30000,10,"Starting price / nail","per_nail"],
+["essential","Combo","Essential",299000,85,"Classic Manicure + Gel Polish","fixed"],
+["signature","Combo","Signature",499000,120,"Spa Manicure + Spa Pedicure","fixed"],
+["royal","Combo","Royal Luxury",899000,195,"Luxury Manicure + Luxury Pedicure + Gel Polish","fixed"]
+].map(([id,cat,name,price,mins,desc,kind])=>({id,cat,name,price,mins,desc,kind}));
+
+
+</script>
+<!-- Embedded ops-engine.js | English 3.2 -->
+<script>
+/* Demo operations engine: no real customer PII, browser storage only. */
+(function(root){
+"use strict";
+const skills={prep:"Manicure",pedi:"Pedicure",gel:"Gel Polish",art:"Nail art",extension:"Nail extensions",spa:"Spa & massage"};
+const rules={
+"basic-mani":{prep:1},"classic-mani":{prep:2},"spa-mani":{prep:2,spa:2},"luxury-mani":{prep:3,spa:3},"regular-polish":{prep:1},"gel":{prep:1,gel:2},
+"basic-pedi":{pedi:1},"classic-pedi":{pedi:2},"spa-pedi":{pedi:2,spa:2},"luxury-pedi":{pedi:3,spa:3},"heel":{pedi:2},"massage":{spa:2},
+"french":{gel:2,art:2},"ombre":{gel:2,art:2},"cateye":{gel:2,art:2},"chrome":{gel:2,art:2},"art":{art:2},"charm":{art:2},"custom":{art:3,gel:3},
+"gelx":{extension:2,gel:2},"acrylic":{extension:3},"builder":{extension:2,gel:2},"tips":{extension:1},"fill":{extension:2},"remove-gel":{gel:1},"remove-extension":{extension:2},"repair":{extension:2},
+"essential":{prep:2,gel:2},"signature":{prep:2,pedi:2,spa:2},"royal":{prep:3,pedi:3,spa:3,gel:2}};
+const key="emeraude_ops_v2";
+const day=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Asia/Ho_Chi_Minh"});
+const clock=()=>new Date().toLocaleTimeString("en-GB",{timeZone:"Asia/Ho_Chi_Minh",hour:"2-digit",minute:"2-digit"});
+const minute=t=>Number(t.slice(0,2))*60+Number(t.slice(3,5));
+const fmt=n=>String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0");
+const covers=(staff,req)=>Object.entries(req).every(([k,v])=>(staff.skills[k]||0)>=v);
+const verifyDate=d=>/^\d{4}-\d{2}-\d{2}$/.test(d)&&!isNaN(Date.parse(d));
+const verifyTime=t=>/^([01]\d|2[0-3]):[0-5]\d$/.test(t);
+const overlap=(a,b,c,d)=>a<d&&c<b;
+const clone=x=>JSON.parse(JSON.stringify(x));
+function create(data,storage,nowDay=day){
+ const map=Object.fromEntries(data.map(s=>[s.id,s]));
+ const fresh=()=>({employees:[
+ {id:"NV01",name:"Artist A",active:true,shiftStart:"09:00",shiftEnd:"19:00",target:1500000,skills:{prep:3,pedi:2,gel:3,art:3,extension:2,spa:2}},
+ {id:"NV02",name:"Artist B",active:true,shiftStart:"09:00",shiftEnd:"19:00",target:1500000,skills:{prep:3,pedi:3,gel:3,art:2,extension:3,spa:3}},
+ {id:"NV03",name:"Artist C",active:true,shiftStart:"09:00",shiftEnd:"19:00",target:1000000,skills:{prep:2,pedi:2,gel:2,art:1,extension:1,spa:2}},
+ {id:"NV04",name:"Artist D",active:true,shiftStart:"09:00",shiftEnd:"19:00",target:1000000,skills:{prep:2,pedi:2,gel:2,art:2,extension:0,spa:1}}
+ ],bookings:[],checkins:[],events:[],seq:0});
+ const get=()=>{const raw=storage.getItem(key);return raw?JSON.parse(raw):fresh()};
+ const save=s=>{storage.setItem(key,JSON.stringify(s));return s};
+ function log(s,date,msg){s.events.unshift({date,msg,at:new Date().toISOString()});s.events=s.events.slice(0,300)}
+ const reqFor=items=>{let r={};for(const i of items){if(!map[i.id]||!rules[i.id])throw Error("Service skill requirements are missing");for(const [k,v] of Object.entries(rules[i.id]))r[k]=Math.max(r[k]||0,v)}return r};
+ function validate(items){if(!Array.isArray(items)||!items.length)throw Error("No services selected");let ids=new Set();for(const i of items){let s=map[i.id];if(!s||ids.has(i.id)||!Number.isInteger(i.quantity)||i.quantity<1||i.quantity>(s.kind==="per_nail"?20:1))throw Error("Invalid service or quantity");ids.add(i.id)}let combos={essential:["classic-mani","gel"],signature:["spa-mani","spa-pedi"],royal:["luxury-mani","luxury-pedi","gel"]};let cs=Object.keys(combos).filter(x=>ids.has(x));if(cs.length>1||cs.some(x=>combos[x].some(y=>ids.has(y))))throw Error("Package contains duplicate services")}
+ function stat(s,id,date){let jobs=s.bookings.filter(b=>b.employeeId===id&&b.date===date&&b.status==="completed");return {revenue:jobs.reduce((a,b)=>a+b.paid,0),jobs:jobs.length,mins:jobs.reduce((a,b)=>a+b.minutes,0),wait:jobs.length?Math.round(jobs.reduce((a,b)=>a+Math.max(0,b.started-b.arrived),0)/jobs.length):null}}
+ const checked=(s,e,date)=>s.checkins.find(x=>x.employeeId===e.id&&x.date===date);
+ const load=(s,id,date)=>s.bookings.filter(b=>b.date===date&&b.employeeId===id&&["assigned","in_service","completed"].includes(b.status));
+ function provisional(s,b){const start=minute(b.time),end=start+b.minutes;let candidates=s.employees.filter(e=>e.active&&covers(e,b.requirements)&&minute(e.shiftStart)<=start&&minute(e.shiftEnd)>=end&&!s.bookings.some(x=>x.id!==b.id&&x.date===b.date&&x.status!=="cancelled"&&(x.employeeId||x.proposedId)===e.id&&overlap(start,end,x.started??minute(x.time),(x.started??minute(x.time))+x.minutes)));
+ candidates.sort((a,c)=>{const n=e=>s.bookings.filter(x=>x.id!==b.id&&x.date===b.date&&x.status!=="cancelled"&&(x.employeeId||x.proposedId)===e.id).length;return n(a)-n(c)||((checked(s,a,b.date)?.order??999999)-(checked(s,c,b.date)?.order??999999))||a.id.localeCompare(c.id)});return candidates[0]}
+ function addBooking(date,time,items){if(!verifyDate(date)||!verifyTime(time))throw Error("Invalid date or time");validate(items);const s=get(),b={id:"EM-"+String(++s.seq).padStart(5,"0"),date,time,items:clone(items),requirements:reqFor(items),total:items.reduce((a,i)=>a+map[i.id].price*i.quantity,0),minutes:items.reduce((a,i)=>a+map[i.id].mins*i.quantity,0),status:"booked",createdOrder:s.seq,employeeId:null,paid:0};const p=provisional(s,b);b.proposedId=p?.id||null;b.proposedName=p?.name||null;s.bookings.push(b);log(s,date,b.id+" · "+(p?"Proposed "+p.name:"Awaiting qualified staff and an available shift"));save(s);return clone(b)}
+ function dispatch(s,date,at){const queue=s.bookings.filter(b=>b.date===date&&b.status==="waiting").sort((a,b)=>a.arrivalOrder-b.arrivalOrder);
+ for(const b of queue){const start=Math.max(at,b.arrived,minute(b.time)),end=start+b.minutes;if(start>at){b.reason="Waiting for appointment time";continue}
+ let eligible=s.employees.filter(e=>e.active&&covers(e,b.requirements)&&checked(s,e,date)&&checked(s,e,date).at<=at&&minute(e.shiftStart)<=start&&minute(e.shiftEnd)>=end&&!s.bookings.some(x=>x.date===date&&x.employeeId===e.id&&["assigned","in_service"].includes(x.status))&&!s.bookings.some(x=>x.id!==b.id&&x.date===date&&x.status==="booked"&&x.proposedId===e.id&&minute(x.time)>start&&overlap(start,end,minute(x.time),minute(x.time)+x.minutes)));
+ if(!eligible.length){b.reason="Waiting for checked-in, qualified and available staff";continue}
+ // Rotating queue: first check-in initially; after an assignment, employee moves to end.
+ const rank=e=>{const ci=checked(s,e,date);const jobs=load(s,e.id,date);return Math.max(ci.order,...jobs.map(x=>x.assignmentOrder||0))};
+ eligible.sort((a,c)=>rank(a)-rank(c)||checked(s,a,date).order-checked(s,c,date).order||a.id.localeCompare(c.id));
+ const e=eligible[0];b.employeeId=e.id;b.status="assigned";b.assignmentOrder=++s.seq;b.assignedAt=at;b.reason="Qualified · check-in rotation";log(s,date,b.id+" → "+e.name+" · queue #"+b.arrivalOrder);
+ }return s}
+ function checkEmployee(id,date,time){if(!verifyDate(date)||!verifyTime(time))throw Error("Invalid date or time");let s=get();const e=s.employees.find(e=>e.id===id&&e.active);if(!e)throw Error("Staff member is inactive");if(checked(s,e,date))throw Error("Checked in");const at=minute(time);if(at>=minute(e.shiftEnd))throw Error("Shift has ended");if(s.checkins.some(x=>x.date===date&&x.at>at))throw Error("Staff check-in time cannot go backwards");s.checkins.push({employeeId:id,date,at,order:++s.seq});log(s,date,e.name+" check-in "+time);dispatch(s,date,at);save(s)}
+ function act(id,action,time,amount){if(!verifyTime(time))throw Error("Invalid time");const s=get(),b=s.bookings.find(x=>x.id===id);if(!b)throw Error("Booking not found");const at=minute(time);if(action==="arrive"&&b.status==="booked"){const prev=s.bookings.filter(x=>x.date===b.date&&x.arrived!=null);if(prev.some(x=>x.arrived>at))throw Error("Check-in time cannot precede previous arrivals");b.status="waiting";b.arrived=at;b.arrivalOrder=++s.seq;log(s,b.date,b.id+" customer checked in "+time);dispatch(s,b.date,at)}else if(action==="start"&&b.status==="assigned"){let e=s.employees.find(x=>x.id===b.employeeId);if(!e?.active||!covers(e,b.requirements)||!checked(s,e,b.date)||at<b.assignedAt||at+b.minutes>minute(e.shiftEnd)||s.bookings.some(x=>x.id!==b.id&&x.date===b.date&&x.status==="booked"&&x.proposedId===e.id&&minute(x.time)>at&&overlap(at,at+b.minutes,minute(x.time),minute(x.time)+x.minutes)))throw Error("Cannot start: invalid time, shift, proposed booking or skills");b.status="in_service";b.started=at;log(s,b.date,b.id+" started "+time)}else if(action==="complete"&&b.status==="in_service"){if(at<b.started||!Number.isInteger(amount)||amount<0||amount>100000000)throw Error("Invalid payment amount or completion time");b.status="completed";b.paid=amount;b.finished=at;log(s,b.date,b.id+" completed · "+amount+" VND");dispatch(s,b.date,at)}else if(action==="cancel"&&["booked","waiting","assigned"].includes(b.status)){b.status="cancelled";log(s,b.date,b.id+" cancelled");dispatch(s,b.date,at)}else throw Error("Invalid status transition");save(s)}
+ function employee(e){if(!e.name.trim()||e.name.length>60||!verifyTime(e.shiftStart)||!verifyTime(e.shiftEnd)||minute(e.shiftStart)>=minute(e.shiftEnd)||!Number.isInteger(e.target)||e.target<0)throw Error("Check name, shift times and target");if(Object.keys(skills).some(k=>![0,1,2,3].includes(e.skills[k])))throw Error("Invalid skill level");let s=get();if(!e.id)e.id="NV-"+String(++s.seq).padStart(4,"0");const old=s.employees.find(x=>x.id===e.id);if(old){if(s.bookings.some(b=>b.employeeId===e.id&&["assigned","in_service"].includes(b.status))&&(!e.active||!s.bookings.filter(b=>b.employeeId===e.id&&["assigned","in_service"].includes(b.status)).every(b=>covers(e,b.requirements))))throw Error("Staff member has an active job; cannot reduce skills or deactivate");s.employees=s.employees.map(x=>x.id===e.id?clone(e):x)}else s.employees.push(clone(e));save(s);return e}
+ function run(date,time){if(!verifyDate(date)||!verifyTime(time))throw Error("Invalid date or time");let s=get();dispatch(s,date,minute(time));save(s)}
+ function reset(){save(fresh())}
+ return {get,save,addBooking,employee,checkEmployee,act,run,reset,stat,reqFor,checked,skills,rules,day:nowDay,clock,minute,fmt,covers};
+}
+if(typeof module!=="undefined"&&module.exports)module.exports={create,skills,rules};else root.NailOps=create(catalog,root.localStorage);
+})(typeof window!=="undefined"?window:globalThis);
+
+</script>
+<!-- Embedded script.js | English 3.2 -->
+<script>
+"use strict";
+const products=[["Cuticle Oil","Nourishing cuticle oil",120000],["Hand Cream","Moisturizing hand cream",180000],["Nail Care Kit","At-home nail care kit",450000],["Nail Strengthener","Nail strengthening treatment",150000],["Foot Scrub","Exfoliating foot scrub",220000],["Gift Voucher","Gift voucher – starting price",300000]];
+const byId=Object.fromEntries(catalog.map(s=>[s.id,s])),selected=new Map();
+const comboMembers={essential:["classic-mani","gel"],signature:["spa-mani","spa-pedi"],royal:["luxury-mani","luxury-pedi","gel"]};
+const $=id=>document.getElementById(id),money=value=>new Intl.NumberFormat("en-US",{style:"currency",currency:"VND"}).format(value);
+let active="All", busy=false, connected=false;
+const cfg=window.EMERAUDE||{};
+const format=s=>(s.kind!=="fixed"?"From ":"")+money(s.price)+(s.kind==="per_nail"?"/nail":"");
+const categories=["All","Manicure","Pedicure","Nail Art","Extensions & Removal"];
+function renderServices(){
+ $("tabs").replaceChildren(...categories.map(c=>{const b=document.createElement("button");b.type="button";b.className="tab"+(active===c?" active":"");b.textContent=c;b.setAttribute("aria-pressed",active===c);b.onclick=()=>{active=c;renderServices()};return b}));
+ $("service-list").innerHTML=catalog.filter(s=>s.cat!=="Combo"&&(active==="All"||s.cat===active)).map(s=>`<div class="service-item"><div><strong>${s.name}</strong><small>${s.desc} · ${s.mins} min${s.kind==="per_nail"?"/nail":""}</small></div><span class="price">${format(s)}</span><button type="button" class="add ${selected.has(s.id)?"active":""}" data-add="${s.id}" aria-label="${selected.has(s.id)?"Remove":"Select"} ${s.name}">${selected.has(s.id)?"✓":"+"}</button></div>`).join("");
+}
+function renderPackages(){
+ $("packages").innerHTML=catalog.filter(s=>s.cat==="Combo").map((s,i)=>`<article class="package ${i===1?"highlight":""}"><h3>${s.name}</h3><div class="pack-price">${money(s.price)}</div><p>${s.desc}</p><small>${s.mins} min · Save ${money([31000,101000,131000][i])}</small><button type="button" class="btn ${i===1?"gold":""}" data-add="${s.id}">${selected.has(s.id)?"Deselect":"Select package"}</button></article>`).join("");
+}
+function calc(){let cost=0,mins=0,est=false;for(const [id,q] of selected){const s=byId[id];cost+=s.price*q;mins+=s.mins*q;est ||= s.kind!=="fixed"}return{cost,mins,est}}
+function render(){
+ renderServices();renderPackages();$("selection").innerHTML=selected.size?[...selected].map(([id,q])=>{const s=byId[id];return `<div class="selected-row"><span class="item-name">${s.name}</span>${s.kind==="per_nail"?`<span class="qty"><button type="button" data-qty="${id}" data-delta="-1" aria-label="Decrease nail quantity">−</button>${q}<button type="button" data-qty="${id}" data-delta="1" aria-label="Increase nail quantity">+</button></span>`:""}<strong>${money(s.price*q)}</strong><button type="button" data-remove="${id}" aria-label="Remove ${s.name}">×</button></div>`}).join(""):'<p class="muted">No services selected. <a href="#services" style="text-decoration:underline">View price list</a></p>';
+ const t=calc();$("total").textContent=(t.est?"From ":"")+money(t.cost);$("duration").textContent=t.mins+" min";$("submit").disabled=!selected.size||busy;
+}
+function toggle(id){if(selected.has(id))selected.delete(id);else{if(comboMembers[id]){for(const c of Object.keys(comboMembers))selected.delete(c);for(const m of comboMembers[id])selected.delete(m)}else{for(const c of Object.keys(comboMembers))if(comboMembers[c].includes(id))selected.delete(c)}selected.set(id,1)}$("feedback").textContent="";render()}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.add){toggle(b.dataset.add);return}if(b.dataset.remove){selected.delete(b.dataset.remove);render();$("feedback").textContent=""}if(b.dataset.qty){const id=b.dataset.qty;selected.set(id,Math.max(1,Math.min(20,(selected.get(id)||1)+Number(b.dataset.delta))));render();$("feedback").textContent=""}});
+$("clear").onclick=()=>{selected.clear();render();$("feedback").textContent=""};
+$("product-grid").innerHTML=products.map(p=>`<article class="product"><h3>${p[0]}</h3><p>${p[1]}</p><span class="price">${p[0]==="Gift Voucher"?"From ":""}${money(p[2])}</span></article>`).join("");
+const today=()=>new Date().toLocaleDateString("sv-SE",{timeZone:"Asia/Ho_Chi_Minh"});$("date").min=today();
+for(let h=9;h<=19;h++)for(const m of ["00","30"]){if(h===19&&m==="30")continue;const v=String(h).padStart(2,"0")+":"+m;$("time").add(new Option(v,v))}
+const menu=document.querySelector(".menu"),nav=document.querySelector("nav");menu.onclick=()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open))};nav.onclick=e=>{if(e.target.tagName==="A"){nav.classList.remove("open");menu.setAttribute("aria-expanded","false")}};
+const dialog=$("lightbox");document.querySelectorAll("[data-photo]").forEach(b=>b.onclick=()=>{$("lightbox-image").className="photo "+b.dataset.photo;$("lightbox-caption").textContent=b.innerText+" — concept image";dialog.showModal()});dialog.querySelector(".close").onclick=()=>dialog.close();dialog.addEventListener("click",e=>{if(e.target===dialog)dialog.close()});
+async function rpc(name,body){const result=await fetch(cfg.supabaseUrl.replace(/\/$/,"")+"/rest/v1/rpc/"+name,{method:"POST",headers:{"Content-Type":"application/json",apikey:cfg.publishableKey},body:JSON.stringify(body)});if(!result.ok)throw new Error("Request failed");return result.json()}
+async function init(){if(!cfg.supabaseUrl||!cfg.publishableKey)return;try{if(!/^https:\/\/[a-z0-9-]+\.supabase\.co\/?$/i.test(cfg.supabaseUrl)||!/^sb_publishable_/.test(cfg.publishableKey))throw Error("Invalid configuration");const data=await rpc("emeraude_catalog",{});if(!Array.isArray(data)||data.length!==catalog.length||!catalog.every(s=>data.some(d=>d.id===s.id&&d.price===s.price&&d.minutes===s.mins&&d.price_kind===s.kind)))throw Error("catalog mismatch");connected=true;$("mode").textContent="Connected to Supabase · requests are saved, pending confirmation";$("submit").textContent="Submit booking request";document.querySelector('label:has(#name)').firstChild.textContent="Full name";document.querySelector('label:has(#phone)').firstChild.textContent="Phone";$("booking-form").querySelector("#name").placeholder="Full name";$("phone").placeholder="Phone number"}catch{$("mode").textContent="Connection failed or catalog mismatch · booking temporarily unavailable"}}
+$("booking-form").addEventListener("submit",async e=>{e.preventDefault();if(busy||!selected.size)return;const t=calc(), date=$("date").value,time=$("time").value;if(date<today()||new Date(date+"T"+time+":00+07:00")<=new Date()){ $("feedback").textContent="Please choose a future time.";return}if(!connected && (cfg.supabaseUrl||cfg.publishableKey)){$("feedback").textContent="System not connected. Try again later; no request was submitted.";return}if(!connected){try{const b=NailOps.addBooking(date,time,[...selected].map(([id,quantity])=>({id,quantity})));$("feedback").textContent="DEMO BOOKING "+b.id+" — saved locally, not sent to the studio\n"+date+" · "+time+" · "+[...selected].map(([id,q])=>byId[id].name+(q>1?" × "+q:"")).join(", ")+"\n"+(t.est?"From ":"")+money(t.cost)+" · "+t.mins+" min\n"+(b.proposedName?"Proposed staff assignment: "+b.proposedName:"No eligible staff available; awaiting assignment.")+"\nName, phone and notes are not stored.";selected.clear();e.target.reset();render()}catch(err){$("feedback").textContent="Unable to save demo: "+err.message}return}busy=true;render();try{const result=await rpc("emeraude_request_booking",{p_name:$("name").value.trim(),p_phone:$("phone").value.trim(),p_date:date,p_time:time,p_note:$("note").value,p_items:[...selected].map(([id,quantity])=>({id,quantity}))});$("feedback").textContent="Request saved "+result.id+" · awaiting studio confirmation.\nEstimated price: "+money(result.total);selected.clear();e.target.reset()}catch{$("feedback").textContent="Unable to save the request. Please try again; your booking is not confirmed."}finally{busy=false;render()}});
+render();init();
+
+</script>
 </body></html>
